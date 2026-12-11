@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Layout - Original Shape</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <body>
+    <style>
+      .pizza-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 450px; /* Pizza container ka size control karne ke liye */
+}
+
+.main-pizza {
+  width: 100%;
+  display: block;
+}
+
+/* Charon choti images ki common styling */
+.floating-item {
+  position: absolute;
+  width: 75px; /* Apni marzi se chota ya bada kar sakte hain */
+  z-index: 5;
+}
+
+/* 1. Top Left Image */
+.top-img-1 {
+  top: 0;
+  left: 10px;
+}
+
+/* 2. Top Right Image */
+.top-img-2 {
+  top: 0;
+  right: 10px;
+}
+
+/* 3. Bottom Left Image */
+.bottom-img-1 {
+  bottom: 0;
+  left: 10px;
+}
+
+/* 4. Bottom Right Image */
+.bottom-img-2 {
+  bottom: 0;
+  right: 10px;
+}
+
+/* Dono Cards (Upar aur Neechay wali images ke bilkul darmiyan) */
+.food-card-left,
+.food-card-right {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 210px;
+  background-color: rgba(255, 255, 255, 0.95);
+  z-index: 10;
+  border-radius: 10px;
+}
+
+.food-card-left {
+  left: -30px;
+}
+
+.food-card-right {
+  right: -30px;
+}
+
+    </style>
+
+<!-- Right Side Section -->
+<div class="col-md-6 d-flex justify-content-center align-items-center">
+  <div class="pizza-container position-relative">
+
+    <!-- Main Pizza Image -->
+    <img src="./images/pizza_PNG44005 1 (1).png" alt="Main Pizza" class="main-pizza img-fluid">
+
+    <!-- Top Floating Images -->
+    <img src="./images/Mask Group (22).png" alt="Top Left" class="floating-item top-img-1">
+    <img src="./images/kindpng_2814723 5.png" alt="Top Right" class="floating-item top-img-2">
+
+    <!-- Left Side Food Card -->
+    <div class="card food-card-left shadow border-0">
+      <div class="row g-0 align-items-center">
+        <div class="col-4">
+          <img src="./images/Mask group (24).png" class="img-fluid rounded-start" alt="chicken">
+        </div>
+        <div class="col-8">
+          <div class="card-body p-2">
+            <h6 class="card-title mb-1" style="font-size: 12px;">HOT CHICKEN BREAST</h6>
+            <p class="card-text text-danger fw-bold mb-0" style="font-size: 13px;">$10.00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side Food Card -->
+    <div class="card food-card-right shadow border-0">
+      <div class="row g-0 align-items-center">
+        <div class="col-4">
+          <img src="./images/Mask group (24).png" class="img-fluid rounded-start" alt="chicken">
+        </div>
+        <div class="col-8">
+          <div class="card-body p-2">
+            <h6 class="card-title mb-1" style="font-size: 12px;">HOT CHICKEN BREAST</h6>
+            <p class="card-text text-danger fw-bold mb-0" style="font-size: 13px;">$10.00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Floating Images -->
+    <img src="./images/Mask Group (23).png" alt="Bottom Left" class="floating-item bottom-img-1">
+    <img src="./images/kindpng_33979 6.png" alt="Bottom Right" class="floating-item bottom-img-2">
+
+  </div>
+</div>
+
+
+
+
+
+
+  </body>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+</body>
+</html>

@@ -1,0 +1,382 @@
+body{
+    background-color: #F1F7EB;
+}
+  .nav-link {
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #dc3545 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 6px;
+}
+
+.b-img {
+  position: relative;
+}
+
+.b-img::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 30%;
+  height: 10px;
+  background-color: #dc3545;
+  clip-path: polygon(0 0, 100% 0, 100% 15%, 0 100%);
+}
+
+.b-img::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 30%;
+  height: 10px;
+  background-color: #dc3545;
+  clip-path: polygon(0 85%, 100% 0, 100% 100%, 0 100%);
+}
+.d-bg {
+    background-image: url(images/circle.png);
+    background-repeat: no-repeat;
+    background-size: 60% auto;
+    background-position: center -20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+}
+     .pizza-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 450px; 
+}
+
+.main-pizza {
+  width: 100%;
+  display: block;
+}
+
+
+.floating-item {
+  position: absolute;
+  width: 75px; 
+  z-index: 5;
+}
+
+
+.top-img-1 {
+  top: 0;
+  left: 10px;
+}
+
+
+.top-img-2 {
+  top: 0;
+  right: 10px;
+}
+
+
+.bottom-img-1 {
+  bottom: 0;
+  left: 10px;
+}
+
+
+.bottom-img-2 {
+  bottom: 0;
+  right: 10px;
+}
+
+
+.food-card-left
+                {
+  position: absolute;
+  top: 20%;
+  transform: translateY(-50%);
+  width:210px;
+  background-color: rgba(255, 255, 255, 0.95);
+  z-index: 10;
+  border-radius: 10px;
+}
+
+.food-card-left {
+  left: -30px;
+}
+
+.food-card-right {
+  position: absolute;
+  top: 60%;
+  transform: translateX(-70%);
+  width:200px;
+  background-color: rgba(255, 255, 255, 0.95);
+  z-index: 10;
+  border-radius: 10px;
+}
+
+.food-card-right {
+  right: -30px;
+
+}
+.man-img {
+    width: 90%;
+    height: auto;
+    margin-bottom: -45px;
+}
+
+
+.pizza-container {
+      position: relative;
+      width: 350px;
+      height: 350px;
+      margin: 0 260px;
+      flex-shrink: 0;
+    }
+
+    .main-pizza {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 15px 25px rgba(0,0,0,0.25));
+    }
+
+    .floating-item {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+      z-index: 10;
+      filter: drop-shadow(0 5px 10px rgba(0,0,0,0.2));
+      transition: transform 0.3s ease;
+    }
+
+    .floating-item:hover {
+      transform: scale(1.12);
+    }
+
+    .top-img-1 {
+      top: -45px;
+      left: 60px;
+    }
+
+    .top-img-2 {
+      top: -45px;
+      right: 60px;
+    }
+
+    .bottom-img-1 {
+      bottom: -45px;
+      left: 60px;
+    }
+
+    .bottom-img-2 {
+      bottom: -45px;
+      right: 60px;
+    }
+
+    .food-card {
+     
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 20;
+      background-color: white;
+    }
+
+    .food-card-left {
+      right: calc(100% + 25px);
+    }
+
+    .food-card-right {
+      left: calc(100% + 25px);
+    }
+
+    .food-img {
+      width: 55px;
+      height: 55px;
+      object-fit: cover;
+    }
+
+
+
+        .features {
+            background: #000;
+            padding: 20px 0;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            color: #fff;
+        }
+
+        .feature-icon {
+            width: 78px;
+            height: 78px;
+            min-width: 78px;
+            border-radius: 50%;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .feature-icon i {
+            font-size: 34px;
+            color: #ff2635;
+        }
+
+        .feature-content h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: #fff;
+        }
+
+        .feature-content p {
+            font-size: 12px;
+            line-height: 1.3;
+            color: #aaa;
+            margin-bottom: 0;
+            max-width: 250px;
+        }
+     
+.pizza-card {
+    background: #fcfbf3;
+    border-radius: 40px;
+    padding: 40px 25px;
+    min-height: 514px;
+    box-shadow: 0px 35px 40px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.man{
+    width: 76.62666320800781;
+       height: 76.62666320800781;
+
+        top: 408.36px;
+       left: 318.45px;
+       margin-top: 70px;
+
+}
+.pizza-img {
+    width: 205px;
+    height: 205px;
+    margin: 0 auto 50px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pizza-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.card-content h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 18px;
+    white-space: nowrap;
+}
+
+.card-content p {
+    font-size: 13px;
+    font-weight: 400;
+    color: #666;
+    line-height: 1.6;
+    text-align: left;
+    margin-bottom: 35px;
+}
+.order-btn {
+    transition: all 0.3s ease;
+}
+
+/* 1. Jab mouse Card par jaye to background Red aur text White ho jaye */
+.pizza-card:hover {
+    background-color: red;
+    color: white;
+}
+
+/* Card hover hone par heading aur paragraph ka rang white rakhne ke liye */
+.pizza-card:hover h3,
+.pizza-card:hover p {
+    color: white;
+}
+
+/* 2. Jab mouse Button par jaye to background Black aur text White ho jaye */
+.order-btn:hover {
+    background-color: black !important;
+    color: white !important;
+}
+
+
+
+.order-btn {
+    background: #f41920;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 12px 27px;
+    border-radius: 13px;
+    border: none;
+    transition: 0.3s;
+     text-decoration: none;
+      display: inline-block;
+}
+
+.order-btn:hover {
+    background: #d90008;
+    color: #fff;
+}
+
+
+        
+        .service-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            margin-bottom: 75px;
+        }
+
+        .service-icon {
+            width: 65px;
+            height: 65px;
+            min-width: 65px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #fff;
+            color: #999;
+            font-size: 22px;
+            box-shadow: 0 0 18px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .service-content h3 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .service-content p {
+            font-size: 18px;
+            line-height: 1.4;
+            color: #777;
+            margin: 0;
+        }
+
+        .service-content a {
+            color: #ed1c24;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+        .container-footer{
+            background-color: #272727;
+        }

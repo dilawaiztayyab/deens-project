@@ -1,0 +1,61 @@
+.navbar .nav-link {
+    color: #ffffff !important;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+  }
+
+  .navbar .nav-link:hover {
+    background-color: #ff0000 !important;
+    color: #ffffff !important;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 2px;
+  }
+  .nav-link1 {
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-link1:hover {
+  color: #dc3545 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 6px;
+}
+.background-img{
+    background-image: url(./images/Mask.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.Order-btn {
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 10px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.Order-btn:hover {
+  background-color: #dc3545;
+  color: #ffffff;
+  border-color: #dc3545;
+}
+.order-btn {
+    background: #f41920;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 12px 27px;
+    border-radius: 13px;
+    border: none;
+    transition: 0.3s;
+     text-decoration: none;
+      display: inline-block;
+}
+.order-btn:hover {
+    background-color: black !important;
+    color: white !important;
+}
+.container-footer{
+            background-color: #272727;
+        }

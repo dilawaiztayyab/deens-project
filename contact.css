@@ -1,0 +1,123 @@
+
+.body{
+    background-color: #F1F7EB;
+}
+
+
+.bg-img{
+    background-image:url(images/mask21.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.contact-card {
+    background: #fceaf0;
+    border: 1px solid #f4dce5;
+    border-radius: 20px;
+    min-height: 120px;
+    width: 100%;
+
+}
+
+.email-icon {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    background: #fff;
+    border-radius: 50%;
+}
+
+.email-icon i {
+    color: #f21f2b;
+    font-size: 32px;
+}
+
+.contact-card h4 {
+    color: #201b4e;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.contact-card p {
+    color: #737373;
+    font-size: 17px;
+}
+
+.message-title {
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 1.25;
+    color: #202020;
+    margin-bottom: 22px;
+}
+
+.message-description {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.social-item {
+    gap: 30px;
+    margin-bottom: 22px;
+}
+
+.social-icon {
+    width: 80px;
+    height: 80px;
+    min-width: 80px;
+    background: #f8f8f8;
+    color: #f21f2b;
+    font-size: 30px;
+}
+
+.social-content h4 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #202020;
+    margin-bottom: 8px;
+}
+
+.social-content p {
+    font-size: 17px;
+    color: #777;
+    margin-bottom: 0;
+}
+
+        .form-control {
+            min-height: 70px;
+            border-color: #555;
+            border-radius: 10px;
+        }
+
+        textarea.form-control {
+            min-height: 185px;
+            resize: none;
+        }
+
+        .contact-btn {
+            background-color: #f21d25;
+            border: none;
+            min-width: 190px;
+            min-height: 55px;
+        }
+            .content-section {
+            color: #7d8a9b;
+            font-size: 18px;
+            line-height: 1.9;
+            background-color: white;
+            border: none;
+            
+        }
+
+        .content-section h4 {
+            color: #ff2634;
+            font-size: 23px;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+       
+       
+.container-footer{
+            background-color: #272727;
+        }
